@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "我的起始頁",
+    "description": "擴展名稱"
+  },
+  "extDescription": {
+    "message": "簡潔、美觀、高度可自訂的瀏覽器起始頁擴展。支援全能搜尋、捷徑收納夾、Markdown 便箋與倒數日、天氣、自訂桌布與本地優先備份。",
+    "description": "擴展描述"
+  }
+}

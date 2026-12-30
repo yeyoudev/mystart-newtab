@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyStart - 我的起始页</title>
+    <meta
+      name="description"
+      content="简洁、美观且高度可自定义的浏览器起始页，支持全能搜索、快捷收纳夹、Markdown 便笺与倒数日、天气、自定义壁纸和深色模式。"
+    />
+    <meta name="theme-color" content="#1a1a1a" />
+    <link rel="icon" type="image/svg+xml" href="/icons/logo.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <style>
+      html,
+      body,
+      #app {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+
+      html,
+      body {
+        background: #1a1a1a;
+      }
+    </style>
+  </head>
+  <body>
+    <a
+      href="#app"
+      class="skip-link"
+      style="position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden"
+    >
+      跳转到主内容
+    </a>
+    <div id="app" role="main" aria-label="起始页主内容区域"></div>
+    <noscript>
+      <div style="text-align: center; padding: 50px; color: #fff; font-family: system-ui, sans-serif">
+        <h1>MyStart</h1>
+        <p>This app requires JavaScript to run.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/newtab/main.ts"></script>
+  </body>
+</html>

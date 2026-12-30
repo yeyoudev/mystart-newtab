@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "MyStart New Tab",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "A clean, customizable browser start page with all-round search, shortcut folders, markdown notes, countdowns, weather, and custom wallpapers.",
+    "description": "Extension description"
+  }
+}

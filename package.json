@@ -1,0 +1,50 @@
+{
+  "name": "mystart-newtab",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "A clean, customizable browser start page extension with all-round search, shortcut folders, markdown notes, countdowns, weather, and local-first storage.",
+  "scripts": {
+    "dev": "vite dev",
+    "dev:firefox": "vite dev --mode firefox",
+    "dev:h5": "vite dev --config vite.config.h5.ts",
+    "build": "vite build",
+    "build:firefox": "vite build --mode firefox",
+    "build:h5": "vite build --config vite.config.h5.ts",
+    "build:all": "pnpm build && pnpm build:firefox && pnpm build:h5",
+    "package": "pnpm build && pnpm build:firefox && node scripts/package.js",
+    "preview": "vite preview",
+    "preview:h5": "vite preview --config vite.config.h5.ts",
+    "type-check": "vue-tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@iconify/vue": "^4.3.0",
+    "dompurify": "^3.5.2",
+    "marked": "^17.0.1",
+    "pinia": "^2.3.1",
+    "vue": "^3.5.25",
+    "vue-draggable-plus": "^0.5.6",
+    "vue-i18n": "^11.2.2",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "@iconify-json/ri": "^1.2.10",
+    "@types/dompurify": "^3.2.0",
+    "@types/marked": "^6.0.0",
+    "@types/webextension-polyfill": "^0.12.4",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "archiver": "^7.0.1",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vite-plugin-compression2": "^2.4.0",
+    "vite-plugin-static-copy": "^3.1.4",
+    "vite-plugin-web-extension": "^4.5.0",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^2.2.12"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "extName": {
+    "message": "我的起始页",
+    "description": "扩展名称"
+  },
+  "extDescription": {
+    "message": "简洁、美观、高度可自定义的浏览器起始页扩展。支持全能搜索、快捷收纳夹、Markdown 便笺与倒数日、天气、自定义壁纸与本地优先备份。",
+    "description": "扩展描述"
+  }
+}
